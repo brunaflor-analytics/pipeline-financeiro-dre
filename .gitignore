@@ -1,0 +1,37 @@
+# Segredos e configuração local — nunca versionar
+.env
+.env.*
+!.env.example
+config.json
+config.local.json
+*.key
+*.pem
+
+# Dados reais e saídas operacionais — nunca versionar
+dados_reais/
+entrada/
+saida_operacional/
+temp/
+tmp/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.docx
+*.pdf
+!examples/dados_sinteticos.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Sistema/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Documento interno de auditoria (remover antes de publicar)
+AUDITORIA_E_DECISOES.md

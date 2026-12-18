@@ -1,0 +1,3 @@
+# A simulação e os testes usam apenas a biblioteca padrão do Python 3.11+.
+# Dependências do processo real (coleta via navegador e planilhas com macros)
+# ficam fora desta versão de portfólio de propósito.
