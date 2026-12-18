@@ -1,0 +1,210 @@
+{
+  "_aviso": "DADOS 100% SINTETICOS E FICTICIOS, criados apenas para demonstrar as regras de calculo. Nenhum valor corresponde a empresa, loja ou conta real.",
+  "dfc": {
+    "lancamentos": [
+      {
+        "data": "2026-01-05",
+        "descricao": "Recebimento cartao vendas",
+        "valor": 80000
+      },
+      {
+        "data": "2026-01-08",
+        "descricao": "Pagamento fornecedor mercadorias",
+        "valor": -45000
+      },
+      {
+        "data": "2026-01-10",
+        "descricao": "Folha de salarios e encargos",
+        "valor": -32000
+      },
+      {
+        "data": "2026-01-12",
+        "descricao": "Aluguel e condominio",
+        "valor": -17500
+      },
+      {
+        "data": "2026-01-15",
+        "descricao": "Imposto sobre vendas",
+        "valor": -24000
+      },
+      {
+        "data": "2026-01-18",
+        "descricao": "Transferencia entre contas proprias",
+        "valor": 10000
+      },
+      {
+        "data": "2026-01-20",
+        "descricao": "Compra de equipamento para loja",
+        "valor": -9000
+      },
+      {
+        "data": "2026-01-22",
+        "descricao": "Amortizacao de financiamento",
+        "valor": -5000
+      },
+      {
+        "data": "2026-01-25",
+        "descricao": "Tarifa bancaria mensal",
+        "valor": -350
+      },
+      {
+        "data": "2026-01-28",
+        "descricao": "Lancamento generico sem regra",
+        "valor": -650
+      }
+    ],
+    "saldo_inicial": 80000
+  },
+  "dre": [
+    {
+      "codigo": "1.1",
+      "nome": "Vendas de mercadorias",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 95000,
+      "valor_real": 100000
+    },
+    {
+      "codigo": "2.1",
+      "nome": "Impostos sobre vendas",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 11400,
+      "valor_real": 12000
+    },
+    {
+      "codigo": "3.1",
+      "nome": "Custo da mercadoria vendida",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 50000,
+      "valor_real": 52000
+    },
+    {
+      "codigo": "4.1",
+      "nome": "Comissoes e fretes",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 5700,
+      "valor_real": 6000
+    },
+    {
+      "codigo": "5.1",
+      "nome": "Folha e encargos",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 15000,
+      "valor_real": 15000
+    },
+    {
+      "codigo": "6.1",
+      "nome": "Aluguel e estrutura",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 8000,
+      "valor_real": 8000
+    },
+    {
+      "codigo": "7.1",
+      "nome": "Outros resultados",
+      "unidade": "Unidade Alfa",
+      "valor_orcado": 0,
+      "valor_real": -1000
+    },
+    {
+      "codigo": "1.1",
+      "nome": "Vendas de mercadorias",
+      "unidade": "Unidade Beta",
+      "valor_orcado": 65000,
+      "valor_real": 60000
+    },
+    {
+      "codigo": "2.1",
+      "nome": "Impostos sobre vendas",
+      "unidade": "Unidade Beta",
+      "valor_orcado": 7800,
+      "valor_real": 7200
+    },
+    {
+      "codigo": "3.1",
+      "nome": "Custo da mercadoria vendida",
+      "unidade": "Unidade Beta",
+      "valor_orcado": 34000,
+      "valor_real": 33000
+    },
+    {
+      "codigo": "4.1",
+      "nome": "Comissoes e fretes",
+      "unidade": "Unidade Beta",
+      "valor_orcado": 3900,
+      "valor_real": 3600
+    },
+    {
+      "codigo": "5.1",
+      "nome": "Folha e encargos",
+      "unidade": "Unidade Beta",
+      "valor_orcado": 10000,
+      "valor_real": 10000
+    },
+    {
+      "codigo": "6.1",
+      "nome": "Aluguel e estrutura",
+      "unidade": "Unidade Beta",
+      "valor_orcado": 5500,
+      "valor_real": 5500
+    },
+    {
+      "codigo": "1.1",
+      "nome": "Vendas de mercadorias",
+      "unidade": "Unidade Gama",
+      "valor_orcado": 38000,
+      "valor_real": 40000
+    },
+    {
+      "codigo": "2.1",
+      "nome": "Impostos sobre vendas",
+      "unidade": "Unidade Gama",
+      "valor_orcado": 4560,
+      "valor_real": 4800
+    },
+    {
+      "codigo": "3.1",
+      "nome": "Custo da mercadoria vendida",
+      "unidade": "Unidade Gama",
+      "valor_orcado": 20000,
+      "valor_real": 21000
+    },
+    {
+      "codigo": "4.1",
+      "nome": "Comissoes e fretes",
+      "unidade": "Unidade Gama",
+      "valor_orcado": 2280,
+      "valor_real": 2400
+    },
+    {
+      "codigo": "5.1",
+      "nome": "Folha e encargos",
+      "unidade": "Unidade Gama",
+      "valor_orcado": 7000,
+      "valor_real": 7000
+    },
+    {
+      "codigo": "6.1",
+      "nome": "Aluguel e estrutura",
+      "unidade": "Unidade Gama",
+      "valor_orcado": 4000,
+      "valor_real": 4000
+    }
+  ],
+  "meios_pagamento": {
+    "consolidado": {
+      "Boleto": 10000,
+      "Cartao de credito": 90000,
+      "Cartao de debito": 45000,
+      "Dinheiro": 15000,
+      "Pix": 40000
+    },
+    "venda_direta": {
+      "Boleto": 10000,
+      "Cartao de credito": 20000,
+      "Cartao de debito": 5000,
+      "Dinheiro": 0,
+      "Pix": 15000
+    }
+  },
+  "mes_ref": "2026-01"
+}
